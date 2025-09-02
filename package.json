@@ -10,9 +10,13 @@
   },
   "dependencies": {
     "expo": "~53.0.22",
+    "expo-device": "~7.1.4",
     "expo-status-bar": "~2.2.3",
     "react": "19.0.0",
-    "react-native": "0.79.6"
+    "react-native": "0.79.6",
+    "react-native-base64": "^0.2.1",
+    "react-native-ble-plx": "^3.5.0",
+    "@shopify/react-native-skia": "v2.0.0-next.4"
   },
   "devDependencies": {
     "@babel/core": "^7.25.2",
