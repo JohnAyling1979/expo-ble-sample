@@ -14,9 +14,9 @@ const App = () => {
   const {
     requestPermissions,
     scanForPeripherals,
-    // allDevices,
-    // connectToDevice,
-    // connectedDevice,
+    allDevices,
+    connectToDevice,
+    connectedDevice,
     // heartRate,
     // disconnectFromDevice,
   } = useBLE();
@@ -38,11 +38,10 @@ const App = () => {
     setIsModalVisible(true);
   };
 
-  const connectedDevice = null;
   const heartRate = 0;
   const disconnectFromDevice = () => { };
-  const connectToDevice = () => { };
-  const allDevices = [];
+
+  console.log("connectedDevice", connectedDevice);
 
   return (
     <SafeAreaView style={styles.container}>
